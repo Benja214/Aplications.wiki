@@ -1,0 +1,1 @@
+Durante la semana del 14-10-2024 al 18-10-2024, se realizó la implementación del login, el registro de usuarios y la funcionalidad para ver el perfil cuando el usuario ingresa.
