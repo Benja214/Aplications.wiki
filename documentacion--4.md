@@ -72,6 +72,25 @@ Se realizaron las siguientes validaciones en el sistema de autenticación:
 - Restricciones en campos numéricos (ej. teléfono), asegurando solo la entrada de números.
 - Validación de contraseñas seguras.
 
+PRUEBAS DEL TESTER:
+
+* **Prueba 1**: Confirmación de eliminación de cuenta
+Error: El sistema elimina la cuenta sin pedir confirmación.
+Solución: Implementar un cuadro de diálogo para confirmar la acción antes de eliminar la cuenta.
+
+* **Prueba 2**: Identificación del tipo de cuenta en el perfil
+Error: No se muestra el tipo de cuenta (trabajador o empresa) en el perfil.
+Solución: Añadir una etiqueta en el perfil que indique claramente el tipo de cuenta.
+
+* **Prueba 3**: Restricción de acceso a funciones por rol
+Resultado Observado: Prueba exitosa. Cada rol tiene acceso solo a sus funciones específicas.
+
+* **Prueba 4**: Carga de datos de perfil
+Resultado Observado: Prueba exitosa. Los datos del perfil se muestran correctamente.
+
+* **Prueba 5**: Mensaje de error en inicio de sesión fallido
+Resultado Observado: Prueba exitosa. El sistema informa claramente sobre credenciales incorrectas.
+
 ---
 
 ## 5. Avances
