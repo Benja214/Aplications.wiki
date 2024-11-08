@@ -27,9 +27,19 @@ El propósito de esta aplicación es ofrecer una plataforma que funcione como bu
 - Validaciones: **Finalizadas y funcionando correctamente**.  
 - Observaciones: Aunque el registro y el inicio de sesión están operativos, se han identificado algunos puntos de mejora que serán implementados en futuras actualizaciones.
 
+
+
 ### Mejoras Implementadas:
-- **Login y Registro Sólido**: Sistema robusto con validaciones avanzadas y diseño mejorado.  
-- **Visualización de Ofertas de Empleo**: Se añadió una sección que muestra las ofertas disponibles según el rol del usuario.
+- **Login y Registro Sólido**: Sistema robusto con validaciones avanzadas y diseño mejorado.
+- ****cierre de sección y autocompletar de los datos**.
+
+![image](https://github.com/user-attachments/assets/4601aa7f-cbb3-4c22-8e56-aea64694a395) 
+
+
+- **Visualización de Ofertas de Empleo y creación de empleo**: Se añadió una sección que muestra las ofertas disponibles según el rol del usuario y para el admin la opción de creación de algún empleo .
+
+![image](https://github.com/user-attachments/assets/23770663-ed8c-43fe-b35b-3a89561c9eb3)
+![image](https://github.com/user-attachments/assets/6bacbe62-7266-498a-b042-61fe6be4ae8a)
 
 ---
 
@@ -97,7 +107,9 @@ Se realizaron las siguientes validaciones en el sistema de autenticación:
 **Pantalla de Inicio con Diferenciación de Roles y Visualización de Ofertas de Empleo**  
 Se desarrolló la funcionalidad que permite a los usuarios acceder a diferentes opciones según su rol:
 
-![Pantalla de Inicio Diferenciada](https://github.com/user-attachments/assets/5e1abb45-8107-4fee-ac30-84891ae5cc8c)
+![image](https://github.com/user-attachments/assets/b5af94d6-bdc3-48b9-a781-bc11557d9d47)
+![image](https://github.com/user-attachments/assets/944be2fe-91b2-4afa-a744-fdeb1ab2ca1d)
+
 
 - **Admin**: Acceso a la gestión de usuarios y publicaciones.
 - **Trabajador**: Visualización de ofertas de empleo y postulación.
