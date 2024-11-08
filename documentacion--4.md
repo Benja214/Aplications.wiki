@@ -58,6 +58,7 @@ Dependiendo del rol del usuario, la aplicación ofrece una interfaz personalizad
 - **Trabajador**: Visualización y aplicación a ofertas de empleo.  
 - **Empresa**: Publicación y gestión de ofertas de empleo.  
 
+
 ---
 
 ## 4. Validaciones
@@ -115,7 +116,7 @@ Se desarrolló la funcionalidad que permite a los usuarios acceder a diferentes 
 - **Trabajador**: Visualización de ofertas de empleo y postulación.
 - **Empresa**: Publicación de nuevas ofertas.
 
-Próximo objetivo: **Integración completa de Firebase** con los nuevos módulos antes del 25 de este mes.
+
 
 
 
