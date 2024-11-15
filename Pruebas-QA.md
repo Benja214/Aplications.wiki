@@ -12,6 +12,9 @@
 **Conclusión**: Prueba fallida. Falta el mensaje de bienvenida al iniciar sesión como empresa.  
 **Solución**: Agregar un mensaje de bienvenida que se despliegue al iniciar sesión como empresa.
 
+![Prueba 1](https://github.com/user-attachments/assets/074ddfd6-bf79-4c32-a386-dfa8260920a7)
+
+
 ---
 
 ## Prueba 2
@@ -27,6 +30,12 @@
 **Conclusión**: Prueba fallida. Las funciones en 'fragment_settings' no operan como se espera.  
 **Solución**: Revisar y corregir la lógica de activación del modo oscuro y otras funciones en 'fragment_settings'.
 
+![prueba 2](https://github.com/user-attachments/assets/c898b092-808d-4c41-a31f-58337da8c8f7)
+
+![prueba 2 1](https://github.com/user-attachments/assets/aa987e8b-1145-44e3-ac87-3fbbd547038a)
+
+
+
 ---
 
 ## Prueba 3
@@ -41,6 +50,9 @@
 **Resultado Observado**: El campo de fecha está definido como string.  
 **Conclusión**: Prueba fallida. El campo de fecha no es del tipo correcto.  
 **Solución**: Cambiar el campo a tipo Date e implementar un componente como JCalendar.
+
+![prueba 5](https://github.com/user-attachments/assets/96746914-ab9d-4bbc-8e90-03d1976f8726)
+
 
 ---
 
@@ -101,6 +113,9 @@
 **Conclusión**: Prueba fallida. La validación del correo y contraseña es inadecuada.  
 **Solución**: Corregir la validación para mostrar mensajes de error precisos.
 
+![prueba 3](https://github.com/user-attachments/assets/ffa986d6-3609-4d15-8614-03a449f326d5)
+
+
 ---
 
 ## Prueba 8
@@ -114,6 +129,12 @@
 **Resultado Observado**: No se muestra el tipo de cuenta en el encabezado.  
 **Conclusión**: Prueba fallida. Falta el indicador de tipo de cuenta.  
 **Solución**: Agregar un indicador visible del tipo de cuenta.
+
+![prueba 4](https://github.com/user-attachments/assets/6614ae21-8b73-4fcc-bee7-0e3bd8ab66a2)
+
+![prueba 4 1](https://github.com/user-attachments/assets/f5695557-1efd-4082-be67-647109c68c05)
+
+
 
 ---
 
