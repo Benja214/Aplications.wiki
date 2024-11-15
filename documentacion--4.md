@@ -5,7 +5,7 @@
 2. Documentación del Frontend  
 3. Documentación del Backend  
 4. Validaciones  
-5. Avances
+5. Avances  
 6. Sistema de Postulaciones  
 
 ---
@@ -20,6 +20,8 @@ El propósito de esta aplicación es ofrecer una plataforma que funcione como bu
 - **Pantalla de Inicio con Diferenciación de Roles**: La pantalla principal ahora distingue entre **Admin**, **Trabajador** y **Empresa**, personalizando las funcionalidades y la experiencia de usuario según el tipo de cuenta.
 - **Sistema de Postulaciones**: Implementación que permite a los usuarios trabajadores aplicar a las ofertas de empleo y gestionar sus solicitudes.
 
+*Nota: Incluir un esquema o diagrama de flujo que muestre las interacciones generales de la aplicación.*
+
 ---
 
 ## 2. Documentación del Frontend
@@ -29,19 +31,24 @@ El propósito de esta aplicación es ofrecer una plataforma que funcione como bu
 - Validaciones: **Finalizadas y funcionando correctamente**.  
 - Observaciones: Aunque el registro y el inicio de sesión están operativos, se han identificado algunos puntos de mejora que serán implementados en futuras actualizaciones.
 
-
-
 ### Mejoras Implementadas:
 - **Login y Registro Sólido**: Sistema robusto con validaciones avanzadas y diseño mejorado.
-- ****cierre de sección y autocompletar de los datos**.
+- **Cierre de sesión con confirmación y mensaje de éxito**: Implementado un diálogo de confirmación al cerrar sesión.
+- **Visualización de Ofertas de Empleo y creación de empleo**: Se añadió una sección que muestra las ofertas disponibles según el rol del usuario, con opciones específicas para el admin y empresas.
 
-![image](https://github.com/user-attachments/assets/4601aa7f-cbb3-4c22-8e56-aea64694a395) 
-
+![image](https://github.com/user-attachments/assets/4601aa7f-cbb3-4c22-8e56-aea64694a395)
 
 - **Visualización de Ofertas de Empleo y creación de empleo**: Se añadió una sección que muestra las ofertas disponibles según el rol del usuario y para el admin la opción de creación de algún empleo .
 
 ![image](https://github.com/user-attachments/assets/23770663-ed8c-43fe-b35b-3a89561c9eb3)
 ![image](https://github.com/user-attachments/assets/6bacbe62-7266-498a-b042-61fe6be4ae8a)
+
+
+### Estructura del Frontend:
+- **Componentes**:
+  - `LoginComponent`: Maneja la lógica de autenticación.
+  - `ProfileComponent`: Permite la visualización y edición del perfil.
+  - `JobListComponent`: Muestra las ofertas de trabajo disponibles.
 
 ---
 
@@ -54,6 +61,11 @@ El propósito de esta aplicación es ofrecer una plataforma que funcione como bu
 - **Registro**: Gestión de nuevas cuentas y almacenamiento seguro de credenciales.  
 - **CRUD para Gestión de Usuarios**: Permitir a los usuarios actualizar su información de perfil si se detectan errores.
 
+### Arquitectura y Lógica del Backend:
+La aplicación sigue una arquitectura **MVC** (Modelo-Vista-Controlador) que permite separar las responsabilidades de la lógica de negocio, la visualización y la gestión de datos.
+
+*Incluir un diagrama UML que represente las entidades clave y sus relaciones.*
+
 #### Pantalla de Inicio con Diferenciación de Roles
 Dependiendo del rol del usuario, la aplicación ofrece una interfaz personalizada:  
 - **Admin**: Gestión de usuarios y publicaciones.  
@@ -62,7 +74,7 @@ Dependiendo del rol del usuario, la aplicación ofrece una interfaz personalizad
 
 ---
 
-## 5. Avances
+## 4. Avances
 
 ### Avance n°1:
 **Funcionalidad del Login**: El login fue implementado con parámetros de validación en campos clave:  
@@ -99,7 +111,34 @@ Se desarrolló la funcionalidad que permite a los usuarios acceder a diferentes 
 ![image](https://github.com/user-attachments/assets/b5af94d6-bdc3-48b9-a781-bc11557d9d47)
 ![image](https://github.com/user-attachments/assets/944be2fe-91b2-4afa-a744-fdeb1ab2ca1d)
 
+---
 
-- **Admin**: Acceso a la gestión de usuarios y publicaciones.
-- **Trabajador**: Visualización de ofertas de empleo y postulación.
-- **Empresa**: Publicación de nuevas ofertas.
+### Avance n°5:
+
+**Sistema de Postulaciones Implementado**: Los trabajadores ahora pueden aplicar a las ofertas de empleo y gestionar el estado de sus solicitudes.
+
+* **Resultado**: Las postulaciones se procesan en tiempo real, permitiendo que los usuarios apliquen y reciban notificaciones de las empresas.
+
+### Avance n°6:
+
+**Indicador de Tipo de Cuenta en `nav_header_main`**: Se añadió un indicador en el menú que muestra el tipo de cuenta (Admin, Trabajador, Empresa) junto al nombre del usuario, mejorando la experiencia de navegación.
+
+_Considerar agregar imágenes del flujo de las funcionalidades mejoradas._
+
+---
+
+## 5. Sistema de Postulaciones
+
+El sistema de postulaciones es una de las características más recientes y destacadas del proyecto. Permite a los usuarios trabajadores:
+
+* **Aplicar a ofertas de trabajo** con un solo clic.
+* **Gestionar el estado de sus solicitudes**: Los usuarios pueden ver si su postulación está pendiente, ha sido aceptada o rechazada.
+* **Recibir notificaciones** en caso de cambios en el estado de sus aplicaciones, lo cual mantiene a los usuarios informados en todo momento.
+
+### Detalles Técnicos:
+
+* **Gestión en la base de datos**: Se utilizan tablas específicas para almacenar las solicitudes de los trabajadores y sus estados.
+* **Notificaciones**: Implementación de notificaciones en tiempo real para cambios de estado.
+* **Seguridad**: Las interacciones se protegen mediante autenticación y validaciones de roles para evitar accesos indebidos.
+
+_Agregar diagramas de secuencia o de flujo para ilustrar el proceso de postulación y gestión de solicitudes._
