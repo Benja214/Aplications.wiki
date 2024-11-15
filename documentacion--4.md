@@ -3,9 +3,9 @@
 ## Tabla de Contenidos
 1. Objetivo del Programa y Estructura General  
 2. Documentación del Frontend  
-3. Documentación del Backend  
-4. Avances  
-5. Sistema de Postulaciones  
+3. Documentación del Backend    
+4. Sistema de Postulaciones  
+5. Avances
 
 ---
 
@@ -79,9 +79,28 @@ Dependiendo del rol del usuario, la aplicación ofrece una interfaz personalizad
 - **Trabajador**: Visualización y aplicación a ofertas de empleo.  
 - **Empresa**: Publicación y gestión de ofertas de empleo.  
 
+
 ---
 
-## 4. Avances
+## 4. Sistema de Postulaciones
+
+El sistema de postulaciones es una de las características más recientes y destacadas del proyecto. Permite a los usuarios trabajadores:
+
+* **Aplicar a ofertas de trabajo** con un solo clic.
+* **Gestionar el estado de sus solicitudes**: Los usuarios pueden ver si su postulación está pendiente, ha sido aceptada o rechazada.
+* **Recibir notificaciones** en caso de cambios en el estado de sus aplicaciones, lo cual mantiene a los usuarios informados en todo momento.
+
+### Detalles Técnicos:
+
+* **Gestión en la base de datos**: Se utilizan tablas específicas para almacenar las solicitudes de los trabajadores y sus estados.
+* **Notificaciones**: Implementación de notificaciones en tiempo real para cambios de estado.
+* **Seguridad**: Las interacciones se protegen mediante autenticación y validaciones de roles para evitar accesos indebidos.
+
+![diagrama q va al final](https://github.com/user-attachments/assets/352940dc-ed9b-44f6-9bbe-4e76ce590b06)
+
+---
+
+## 5. Avances
 
 ### Avance n°1:
 **Funcionalidad del Login**: El login fue implementado con parámetros de validación en campos clave:  
@@ -127,23 +146,5 @@ Se desarrolló la funcionalidad que permite a los usuarios acceder a diferentes 
 * **Resultado**: Las postulaciones se procesan en tiempo real, permitiendo que los usuarios apliquen y reciban notificaciones de las empresas.
 
 ![postulacion trabajador](https://github.com/user-attachments/assets/634b089e-aa06-481f-b0d4-6de3ce24164f)
-
----
-
-## 5. Sistema de Postulaciones
-
-El sistema de postulaciones es una de las características más recientes y destacadas del proyecto. Permite a los usuarios trabajadores:
-
-* **Aplicar a ofertas de trabajo** con un solo clic.
-* **Gestionar el estado de sus solicitudes**: Los usuarios pueden ver si su postulación está pendiente, ha sido aceptada o rechazada.
-* **Recibir notificaciones** en caso de cambios en el estado de sus aplicaciones, lo cual mantiene a los usuarios informados en todo momento.
-
-### Detalles Técnicos:
-
-* **Gestión en la base de datos**: Se utilizan tablas específicas para almacenar las solicitudes de los trabajadores y sus estados.
-* **Notificaciones**: Implementación de notificaciones en tiempo real para cambios de estado.
-* **Seguridad**: Las interacciones se protegen mediante autenticación y validaciones de roles para evitar accesos indebidos.
-
-![diagrama q va al final](https://github.com/user-attachments/assets/352940dc-ed9b-44f6-9bbe-4e76ce590b06)
 
 
