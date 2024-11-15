@@ -118,7 +118,8 @@ Se desarrolló la funcionalidad que permite a los usuarios acceder a diferentes 
 **Sistema de Postulaciones Implementado**: Los trabajadores ahora pueden aplicar a las ofertas de empleo y ver el estado de sus solicitudes.
 
 * **Resultado**: Las postulaciones se procesan en tiempo real, permitiendo que los usuarios apliquen y reciban notificaciones de las empresas.
-_Agregar imagen de usuario postulado
+
+_Agregar imagen de usuario postulado_
 
 ---
 
