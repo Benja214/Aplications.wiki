@@ -4,9 +4,8 @@
 1. Objetivo del Programa y Estructura General  
 2. Documentación del Frontend  
 3. Documentación del Backend  
-4. Validaciones  
-5. Avances  
-6. Sistema de Postulaciones  
+4. Avances  
+5. Sistema de Postulaciones  
 
 ---
 
@@ -43,12 +42,18 @@ El propósito de esta aplicación es ofrecer una plataforma que funcione como bu
 ![image](https://github.com/user-attachments/assets/23770663-ed8c-43fe-b35b-3a89561c9eb3)
 ![image](https://github.com/user-attachments/assets/6bacbe62-7266-498a-b042-61fe6be4ae8a)
 
+- **Aceptar o rechazar las postulaciones de trabajadores: se añadio una seccion que permite al usuario aceptar o rechazar las postulaciones del trabajador 
+
+![aceptar o rechazar](https://github.com/user-attachments/assets/0df472f0-5204-4691-b55d-f3c7db4c4fc7)
+![postulado](https://github.com/user-attachments/assets/3be99057-d261-4d4f-a852-61590b40b70f)
 
 ### Estructura del Frontend:
 - **Componentes**:
   - `LoginComponent`: Maneja la lógica de autenticación.
   - `ProfileComponent`: Permite la visualización y edición del perfil.
   - `JobListComponent`: Muestra las ofertas de trabajo disponibles.
+
+
 
 ---
 
@@ -64,7 +69,9 @@ El propósito de esta aplicación es ofrecer una plataforma que funcione como bu
 ### Arquitectura y Lógica del Backend:
 La aplicación sigue una arquitectura **MVC** (Modelo-Vista-Controlador) que permite separar las responsabilidades de la lógica de negocio, la visualización y la gestión de datos.
 
-*Incluir un diagrama UML que represente las entidades clave y sus relaciones.*
+
+ 
+![diagrama UML](https://github.com/user-attachments/assets/27d41046-a1e8-42e1-9011-7f898109ac86)
 
 #### Pantalla de Inicio con Diferenciación de Roles
 Dependiendo del rol del usuario, la aplicación ofrece una interfaz personalizada:  
@@ -119,7 +126,7 @@ Se desarrolló la funcionalidad que permite a los usuarios acceder a diferentes 
 
 * **Resultado**: Las postulaciones se procesan en tiempo real, permitiendo que los usuarios apliquen y reciban notificaciones de las empresas.
 
-_Agregar imagen de usuario postulado_
+![postulacion trabajador](https://github.com/user-attachments/assets/634b089e-aa06-481f-b0d4-6de3ce24164f)
 
 ---
 
@@ -137,4 +144,6 @@ El sistema de postulaciones es una de las características más recientes y dest
 * **Notificaciones**: Implementación de notificaciones en tiempo real para cambios de estado.
 * **Seguridad**: Las interacciones se protegen mediante autenticación y validaciones de roles para evitar accesos indebidos.
 
-_Agregar diagramas de secuencia o de flujo para ilustrar el proceso de postulación y gestión de solicitudes._
+![diagrama q va al final](https://github.com/user-attachments/assets/352940dc-ed9b-44f6-9bbe-4e76ce590b06)
+
+
