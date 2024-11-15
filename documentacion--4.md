@@ -5,7 +5,8 @@
 2. Documentación del Frontend  
 3. Documentación del Backend  
 4. Validaciones  
-5. Avances  
+5. Avances
+6. Sistema de Postulaciones  
 
 ---
 
@@ -17,6 +18,7 @@ El propósito de esta aplicación es ofrecer una plataforma que funcione como bu
 - **Personalización de Preferencias**: Al ingresar, el usuario selecciona si busca trabajo o trabajadores.  
 - **Perfil Personalizable**: Los usuarios pueden completar su perfil con información relevante como CV, número de contacto y correo electrónico.  
 - **Pantalla de Inicio con Diferenciación de Roles**: La pantalla principal ahora distingue entre **Admin**, **Trabajador** y **Empresa**, personalizando las funcionalidades y la experiencia de usuario según el tipo de cuenta.
+- **Sistema de Postulaciones**: Implementación que permite a los usuarios trabajadores aplicar a las ofertas de empleo y gestionar sus solicitudes.
 
 ---
 
