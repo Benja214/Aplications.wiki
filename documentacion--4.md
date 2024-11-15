@@ -115,15 +115,10 @@ Se desarrolló la funcionalidad que permite a los usuarios acceder a diferentes 
 
 ### Avance n°5:
 
-**Sistema de Postulaciones Implementado**: Los trabajadores ahora pueden aplicar a las ofertas de empleo y gestionar el estado de sus solicitudes.
+**Sistema de Postulaciones Implementado**: Los trabajadores ahora pueden aplicar a las ofertas de empleo y ver el estado de sus solicitudes.
 
 * **Resultado**: Las postulaciones se procesan en tiempo real, permitiendo que los usuarios apliquen y reciban notificaciones de las empresas.
-
-### Avance n°6:
-
-**Indicador de Tipo de Cuenta en `nav_header_main`**: Se añadió un indicador en el menú que muestra el tipo de cuenta (Admin, Trabajador, Empresa) junto al nombre del usuario, mejorando la experiencia de navegación.
-
-_Considerar agregar imágenes del flujo de las funcionalidades mejoradas._
+_Agregar imagen de usuario postulado
 
 ---
 
