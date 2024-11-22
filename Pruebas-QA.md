@@ -165,3 +165,160 @@
 **Resultado Observado**: Cada rol tiene acceso solo a sus funciones específicas.  
 **Conclusión**: Prueba exitosa. Las restricciones de acceso están bien implementadas.  
 **Solución**: No se requiere acción.
+
+---
+
+# Informe de Pruebas QA Actualizado para la Aplicación Vanner
+
+## Prueba 1: Confirmación de eliminación de cuenta
+**Objetivo:** Verificar que se utilice BiometricPrompt o KeyguardManager para confirmar la eliminación de cuentas.  
+**Precondiciones:** Usuario autenticado y en la pantalla de perfil.  
+**Pasos de Prueba:**  
+1. Seleccionar la opción "Eliminar cuenta".  
+2. Observar si se solicita confirmación biométrica o mediante contraseña.  
+**Resultado Esperado:** El sistema debe solicitar confirmación mediante BiometricPrompt o KeyguardManager.  
+**Resultado Observado:** El sistema elimina la cuenta sin confirmación adicional.  
+**Conclusión:** Prueba fallida. Falta la implementación de confirmación de eliminación de cuentas.  
+**Solución:** Agregar confirmación biométrica o mediante contraseña para mayor seguridad.  
+
+---
+
+## Prueba 2: Confirmación de correo al registrar cuenta nueva
+**Objetivo:** Confirmar el correo electrónico al registrar una nueva cuenta.  
+**Precondiciones:** Pantalla de registro accesible.  
+**Pasos de Prueba:**  
+1. Registrar una nueva cuenta con un correo electrónico válido.  
+2. Observar si el sistema envía un correo de confirmación.  
+**Resultado Esperado:** El sistema debe enviar un correo electrónico con un enlace de confirmación.  
+**Resultado Observado:** No se envía ningún correo de confirmación al registrar una cuenta.  
+**Conclusión:** Prueba fallida. Falta la confirmación de correo para cuentas nuevas.  
+**Solución:** Implementar envío de correos de confirmación durante el registro.  
+
+---
+
+## Prueba 3: Mostrar contraseña en registro e inicio de sesión
+**Objetivo:** Verificar que el ojo para mostrar la contraseña funcione en los campos de registro e inicio de sesión.  
+**Precondiciones:** Pantalla de registro y login accesibles.  
+**Pasos de Prueba:**  
+1. Ingresar texto en el campo de contraseña.  
+2. Activar el ícono de "ojo" para mostrar la contraseña.  
+**Resultado Esperado:** El texto de la contraseña debe ser visible al activar el ícono de "ojo".  
+**Resultado Observado:** No hay un ícono de "ojo" disponible en el registro ni en el login.  
+**Conclusión:** Prueba fallida. Falta implementar la funcionalidad de mostrar/ocultar contraseña.  
+**Solución:** Agregar el ícono de "ojo" para los campos de contraseña en registro e inicio de sesión.
+
+![WhatsApp Image 2024-11-22 at 15 53 59](https://github.com/user-attachments/assets/fc022d1e-29ac-445b-a529-633337994416)
+  
+
+---
+
+## Prueba 4: Confirmación de clave en el registro
+**Objetivo:** Verificar que exista un campo para confirmar la contraseña al registrarse.  
+**Precondiciones:** Pantalla de registro accesible.  
+**Pasos de Prueba:**  
+1. Intentar registrarse con contraseñas diferentes en los campos.  
+2. Observar si el sistema valida correctamente ambas contraseñas.  
+**Resultado Esperado:** El sistema debe requerir que ambas contraseñas coincidan.  
+**Resultado Observado:** No existe un campo para confirmar la contraseña en el registro.  
+**Conclusión:** Prueba fallida. Falta un campo para confirmar la contraseña.  
+**Solución:** Agregar un campo de confirmación de contraseña en el formulario de registro.  
+
+---
+
+## Prueba 5: Confirmación para eliminar trabajos como empleador
+**Objetivo:** Verificar que se solicite confirmación al eliminar trabajos creados como empleador.  
+**Precondiciones:** Usuario autenticado como empleador y con trabajos creados.  
+**Pasos de Prueba:**  
+1. Intentar eliminar un trabajo publicado.  
+2. Observar si se solicita confirmación antes de eliminar.  
+**Resultado Esperado:** El sistema debe solicitar confirmación antes de eliminar trabajos.  
+**Resultado Observado:** Los trabajos se eliminan sin confirmación.  
+**Conclusión:** Prueba fallida. Falta la confirmación al eliminar trabajos.  
+**Solución:** Agregar un cuadro de diálogo de confirmación para eliminar trabajos.  
+
+---
+
+## Prueba 6: Modificación de correo electrónico
+**Objetivo:** Verificar que se envíe un mensaje de confirmación al correo nuevo antes de actualizarlo.  
+**Precondiciones:** Usuario autenticado y en la pantalla de perfil.  
+**Pasos de Prueba:**  
+1. Intentar cambiar el correo electrónico.  
+2. Observar si se envía un mensaje de confirmación al nuevo correo.  
+**Resultado Esperado:** El sistema debe enviar un mensaje al nuevo correo para confirmar el cambio.  
+**Resultado Observado:** No se envía ningún mensaje de confirmación al nuevo correo.  
+**Conclusión:** Prueba fallida. Falta la confirmación del cambio de correo electrónico.  
+**Solución:** Implementar envío de mensajes de confirmación al cambiar el correo electrónico.  
+
+---
+
+## Prueba 7: Cambiar imagen de perfil
+**Objetivo:** Verificar que los usuarios puedan cambiar su imagen de perfil.  
+**Precondiciones:** Usuario autenticado y en la pantalla de perfil.  
+**Pasos de Prueba:**  
+1. Intentar cambiar la imagen de perfil.  
+2. Observar si el sistema permite subir y guardar una nueva imagen.  
+**Resultado Esperado:** El sistema debe permitir cambiar la imagen de perfil.  
+**Resultado Observado:** No existe una opción para cambiar la imagen de perfil.  
+**Conclusión:** Prueba fallida. Falta la funcionalidad de cambio de imagen de perfil.  
+**Solución:** Agregar una opción para cambiar la imagen de perfil.  
+
+---
+
+## Prueba 8: Logo en modo oscuro
+**Objetivo:** Verificar que el logo cambie de color en modo oscuro.  
+**Precondiciones:** Modo oscuro activado en el dispositivo.  
+**Pasos de Prueba:**  
+1. Activar el modo oscuro.  
+2. Navegar por la aplicación y observar el logo.  
+**Resultado Esperado:** El logo debe ser visible (color blanco) en modo oscuro.  
+**Resultado Observado:** El logo permanece negro y se pierde en modo oscuro.  
+**Conclusión:** Prueba fallida. Falta un vector para el logo en modo oscuro.  
+**Solución:** Agregar un vector del logo en blanco para el modo oscuro.
+
+![WhatsApp Image 2024-11-22 at 15 56 49](https://github.com/user-attachments/assets/0b76217a-ede9-4df1-b897-e8b8b5d77049)
+  
+
+---
+
+## Prueba 9: Confirmaciones para eliminar usuarios y trabajos como administrador
+**Objetivo:** Confirmar eliminación de usuarios y trabajos como administrador.  
+**Precondiciones:** Usuario autenticado como administrador.  
+**Pasos de Prueba:**  
+1. Seleccionar la opción para eliminar un usuario o trabajo.  
+2. Observar si se solicita confirmación.  
+**Resultado Esperado:** El sistema debe solicitar confirmación antes de eliminar usuarios o trabajos.  
+**Resultado Observado:** Los elementos se eliminan sin confirmación.  
+**Conclusión:** Prueba fallida. Falta la confirmación al eliminar usuarios y trabajos.  
+**Solución:** Implementar cuadros de diálogo para confirmar estas acciones críticas.  
+
+---
+
+## Prueba 10: Error al postularse a un trabajo
+**Objetivo:** Solucionar el cierre inesperado al postularse a un trabajo.  
+**Precondiciones:** Usuario autenticado como trabajador y selecciona una oferta de empleo.  
+**Pasos de Prueba:**  
+1. Aplicar a una oferta de trabajo.  
+2. Observar el comportamiento de la aplicación.  
+**Resultado Esperado:** La aplicación debe procesar la postulación sin errores.  
+**Resultado Observado:** La aplicación se cierra con un error de `Looper.prepare()` en Logcat.  
+**Conclusión:** Prueba fallida. Error crítico al procesar la postulación.  
+**Solución:** Revisar el uso del Toast en hilos secundarios y agregar `Looper.prepare()` donde sea necesario.
+
+![image](https://github.com/user-attachments/assets/4ef3091a-8500-42e2-822e-49311ed79757)
+ 
+
+---
+
+## Prueba 11: Error al aceptar una postulación como empleador
+**Objetivo:** Solucionar el cierre inesperado al aceptar una postulación.  
+**Precondiciones:** Usuario autenticado como empleador y con solicitudes de trabajo pendientes.  
+**Pasos de Prueba:**  
+1. Aceptar una postulación de trabajo.  
+2. Observar el comportamiento de la aplicación.  
+**Resultado Esperado:** La aplicación debe procesar la acción sin errores.  
+**Resultado Observado:** La aplicación se cierra con un error de `Looper.prepare()` en Logcat.  
+**Conclusión:** Prueba fallida. Error crítico al aceptar postulaciones.  
+**Solución:** Revisar el uso del Toast en hilos secundarios y agregar `Looper.prepare()` donde sea necesario.
+
+![image](https://github.com/user-attachments/assets/bcfff011-c5b2-4603-abbf-dfc51c5ec8ea)
+
