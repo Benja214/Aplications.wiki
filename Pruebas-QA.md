@@ -207,7 +207,8 @@
 **Conclusión:** Prueba fallida. Falta implementar la funcionalidad de mostrar/ocultar contraseña.  
 **Solución:** Agregar el ícono de "ojo" para los campos de contraseña en registro e inicio de sesión.
 
-![WhatsApp Image 2024-11-22 at 15 53 59](https://github.com/user-attachments/assets/fc022d1e-29ac-445b-a529-633337994416)
+![WhatsApp Image 2024-11-22 at 15 53 59](https://github.com/user-attachments/assets/10307b49-f91c-4d81-83c8-55319b7fadd2)
+
   
 
 ---
@@ -275,7 +276,8 @@
 **Conclusión:** Prueba fallida. Falta un vector para el logo en modo oscuro.  
 **Solución:** Agregar un vector del logo en blanco para el modo oscuro.
 
-![WhatsApp Image 2024-11-22 at 15 56 49](https://github.com/user-attachments/assets/0b76217a-ede9-4df1-b897-e8b8b5d77049)
+![WhatsApp Image 2024-11-22 at 15 56 49](https://github.com/user-attachments/assets/0e78bd6b-8867-4a33-9f4b-adc790ac5509)
+
   
 
 ---
