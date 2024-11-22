@@ -65,9 +65,12 @@ Además, el sistema requiere la aceptación de los términos y condiciones para 
 #### Interfaz del Formulario
 - **diseño del formulario**:  fue concebido para ofrecer una experiencia de usuario fluida e intuitiva. Cada campo incluye una etiqueta clara y mensajes de error descriptivos en caso de validaciones fallidas.
 
+
 ##### Ejemplo del Formulario:
 
-![Formulario de Registro](https://github.com/user-attachments/assets/d1cdd54a-0d27-4646-83a2-9e8643ad6daf)
+![WhatsApp Image 2024-11-22 at 2 37 04 PM](https://github.com/user-attachments/assets/808a7e2c-3d33-47e7-a209-d1107e0a9547)
+
+
 
 ### Estructura del Frontend:
 - **Componentes**:
@@ -205,7 +208,11 @@ El módulo de registro fue optimizado para garantizar una experiencia más segur
 - El formulario de registro es completamente funcional y se encuentra integrado en la aplicación.
 
 ##### **Ejemplo del Formulario Mejorado**
-![Formulario de Registro](https://github.com/user-attachments/assets/d1cdd54a-0d27-4646-83a2-9e8643ad6daf)
+
+
+![WhatsApp Image 2024-11-22 at 2 37 04 PM](https://github.com/user-attachments/assets/095bc1ec-69d2-44b1-9680-f83027a57a58)
+
+
 
 ##### **Impacto**
 Las mejoras en el registro han reducido los errores de ingreso de datos y mejorado la seguridad general del sistema.
