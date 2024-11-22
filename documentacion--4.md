@@ -167,4 +167,50 @@ Se desarrolló la funcionalidad que permite a los usuarios acceder a diferentes 
 
 ![postulacion trabajador](https://github.com/user-attachments/assets/634b089e-aa06-481f-b0d4-6de3ce24164f)
 
+---
+
+### Avance n°6: Sistema de Notificaciones y Mejoras en el Registro
+
+#### **6.1 Sistema de Notificaciones**
+Se desarrolló e implementó un sistema de notificaciones para mejorar la interacción y la comunicación entre trabajadores y empresas dentro de la plataforma.
+
+##### **Descripción**
+El sistema de notificaciones permite:
+- Informar a los trabajadores sobre el estado de sus postulaciones (aceptadas o rechazadas).
+- Facilitar los próximos pasos tras una aceptación mediante mensajes claros.
+- Proveer una experiencia en tiempo real utilizando un sistema de notificaciones push.
+
+##### **Estado Actual**
+- El sistema está funcional y listo para pruebas adicionales.
+- *Imágenes pendientes de incluir.*
+
+---
+
+#### **6.2 Mejoras en el Registro de Usuario**
+
+##### **Descripción**
+El módulo de registro fue optimizado para garantizar una experiencia más segura y eficiente. Los cambios realizados mejoran la validación de datos, la seguridad y la claridad del formulario, asegurando la integridad de la información ingresada por los usuarios.
+
+##### **Nuevas Funcionalidades**
+- **Validaciones Avanzadas**:
+  - Verificación automática de campos obligatorios como nombre, apellido, número de teléfono, correo electrónico, RUT y contraseña.
+  - Validación de formato del correo electrónico y estructura del RUT, incluyendo guion y dígito verificador.
+  - Contraseñas con requisitos de seguridad: letras mayúsculas, minúsculas, números y símbolos.
+
+- **Mejoras en la Interfaz**:
+  - Optimización del diseño para una experiencia de usuario más intuitiva.
+  - Mensajes de error descriptivos que guían al usuario en caso de validaciones fallidas.
+
+##### **Estado Actual**
+- El formulario de registro es completamente funcional y se encuentra integrado en la aplicación.
+
+##### **Ejemplo del Formulario Mejorado**
+![Formulario de Registro](https://github.com/user-attachments/assets/d1cdd54a-0d27-4646-83a2-9e8643ad6daf)
+
+##### **Impacto**
+Las mejoras en el registro han reducido los errores de ingreso de datos y mejorado la seguridad general del sistema.
+
+---
+
+
 
