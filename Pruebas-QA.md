@@ -166,9 +166,9 @@
 **Conclusión**: Prueba exitosa. Las restricciones de acceso están bien implementadas.  
 **Solución**: No se requiere acción.
 
----
+-----
 
-# Informe de Pruebas QA Actualizado para la Aplicación Vanner
+# Informe de Pruebas QA Actualizado semana 10
 
 ## Prueba 1: Confirmación de eliminación de cuenta
 **Objetivo:** Verificar que se utilice BiometricPrompt o KeyguardManager para confirmar la eliminación de cuentas.  
