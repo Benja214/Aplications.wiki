@@ -168,7 +168,7 @@
 
 -----
 
-# Informe de Pruebas QA Actualizado semana 10
+# Informe de Pruebas QA Actualizado semana 14.
 
 ## Prueba 1: Confirmación de eliminación de cuenta
 **Objetivo:** Verificar que se utilice BiometricPrompt o KeyguardManager para confirmar la eliminación de cuentas.  
