@@ -220,4 +220,6 @@ Las mejoras en el registro han reducido los errores de ingreso de datos y mejora
 ---
 
 
+![image](https://github.com/user-attachments/assets/fb14125d-1674-4b25-b1d2-0a80ae3500ae)
+
 
