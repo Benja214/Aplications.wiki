@@ -47,13 +47,33 @@ El propósito de esta aplicación es ofrecer una plataforma que funcione como bu
 ![aceptar o rechazar](https://github.com/user-attachments/assets/0df472f0-5204-4691-b55d-f3c7db4c4fc7)
 ![postulado](https://github.com/user-attachments/assets/3be99057-d261-4d4f-a852-61590b40b70f)
 
+---
+
+### Registro de Usuario
+
+#### Descripción del Registro
+El módulo de registro en la aplicación permite a los usuarios crear una cuenta proporcionando información personal clave y credenciales de acceso. Este proceso es fundamental para garantizar que cada usuario cuente con un perfil único y seguro.
+
+El formulario de registro incluye los siguientes campos requeridos:
+- **Nombre y Apellido**: Identificación del usuario.
+- **Número de Teléfono**: Contacto principal, recomendado para fines laborales.
+- **Correo Electrónico**: Punto de acceso al sistema y comunicación, con validación del formato.
+- **Contraseña**: Credenciales de acceso, con requisitos de seguridad avanzados (longitud mínima, uso de caracteres especiales, etc.).
+
+Además, el sistema requiere la aceptación de los términos y condiciones para proceder con la creación de la cuenta. Este mecanismo asegura el cumplimiento normativo y protege tanto al usuario como a los desarrolladores frente a posibles malentendidos.
+
+#### Interfaz del Formulario
+- **diseño del formulario**:  fue concebido para ofrecer una experiencia de usuario fluida e intuitiva. Cada campo incluye una etiqueta clara y mensajes de error descriptivos en caso de validaciones fallidas.
+
+##### Ejemplo del Formulario:
+
+![Formulario de Registro](https://github.com/user-attachments/assets/d1cdd54a-0d27-4646-83a2-9e8643ad6daf)
+
 ### Estructura del Frontend:
 - **Componentes**:
   - `LoginComponent`: Maneja la lógica de autenticación.
   - `ProfileComponent`: Permite la visualización y edición del perfil.
   - `JobListComponent`: Muestra las ofertas de trabajo disponibles.
-
-
 
 ---
 
