@@ -351,7 +351,10 @@
 **Resultado Esperado:** El sistema debe enviar un mensaje al nuevo correo para confirmar el cambio y, tras la confirmación, actualizar el correo en la base de datos.  
 **Resultado Observado:** No se envía ningún mensaje de confirmación al nuevo correo ni se actualiza el correo electrónico en la cuenta.  
 **Conclusión:** Prueba fallida. Falta la funcionalidad de confirmación al modificar el correo.  
-**Solución:** Implementar el envío de mensajes de confirmación al nuevo correo electrónico y actualizar la lógica para manejar la confirmación correctamente.  
+**Solución:** Implementar el envío de mensajes de confirmación al nuevo correo electrónico y actualizar la lógica para manejar la confirmación correctamente. 
+
+ 
+![Screenshot_20241128_164836_Vner](https://github.com/user-attachments/assets/d839c8b1-2082-432a-b6b9-bc2ad13bea53)
 
 ---
 
@@ -365,7 +368,10 @@
 **Resultado Esperado:** La notificación debe mostrar el nombre del trabajo, por ejemplo: "¡Tu postulación como Kinesiólogo fue aceptada!".  
 **Resultado Observado:** La notificación solo indica que la postulación fue aceptada, sin mencionar el nombre del trabajo.  
 **Conclusión:** Prueba fallida. Falta personalizar el mensaje de la notificación.  
-**Solución:** Actualizar el contenido de las notificaciones para incluir el nombre del trabajo al que se postuló.  
+**Solución:** Actualizar el contenido de las notificaciones para incluir el nombre del trabajo al que se postuló.
+
+
+![Screenshot_20241128_164431_Vner](https://github.com/user-attachments/assets/66a59dc0-8c82-45fa-b945-d41248ab8137)
 
 ---
 
