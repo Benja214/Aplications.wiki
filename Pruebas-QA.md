@@ -324,3 +324,78 @@
 
 ![image](https://github.com/user-attachments/assets/bcfff011-c5b2-4603-abbf-dfc51c5ec8ea)
 
+-----
+
+# Informe de Pruebas QA Actualizado semana 15.
+
+---
+
+## Prueba 1: Modificación de correo electrónico
+**Objetivo:** Verificar que se pueda modificar el correo con un mensaje de confirmación enviado al nuevo correo.  
+**Precondiciones:** Usuario autenticado y en la pantalla de perfil.  
+**Pasos de Prueba:**  
+1. Intentar cambiar el correo electrónico en el perfil.  
+2. Observar si el sistema envía un mensaje de confirmación al nuevo correo.  
+3. Confirmar el cambio desde el nuevo correo electrónico.  
+**Resultado Esperado:** El sistema debe enviar un mensaje al nuevo correo para confirmar el cambio y, tras la confirmación, actualizar el correo en la base de datos.  
+**Resultado Observado:** No se envía ningún mensaje de confirmación al nuevo correo ni se actualiza el correo electrónico en la cuenta.  
+**Conclusión:** Prueba fallida. Falta la funcionalidad de confirmación al modificar el correo.  
+**Solución:** Implementar el envío de mensajes de confirmación al nuevo correo electrónico y actualizar la lógica para manejar la confirmación correctamente.  
+
+---
+
+## Prueba 2: Notificación específica de aceptación de postulación
+**Objetivo:** Verificar que las notificaciones de aceptación de postulaciones especifiquen el nombre del trabajo al cual el usuario aplicó.  
+**Precondiciones:** Usuario autenticado como trabajador y con una postulación activa.  
+**Pasos de Prueba:**  
+1. Realizar una postulación a un trabajo.  
+2. Recibir la notificación de aceptación de la postulación.  
+3. Observar el contenido de la notificación.  
+**Resultado Esperado:** La notificación debe mostrar el nombre del trabajo, por ejemplo: "¡Tu postulación como Kinesiólogo fue aceptada!".  
+**Resultado Observado:** La notificación solo indica que la postulación fue aceptada, sin mencionar el nombre del trabajo.  
+**Conclusión:** Prueba fallida. Falta personalizar el mensaje de la notificación.  
+**Solución:** Actualizar el contenido de las notificaciones para incluir el nombre del trabajo al que se postuló.  
+
+---
+
+## Prueba 3: Switch Buttons de "Notificaciones de trabajos"
+**Objetivo:** Verificar la funcionalidad de los Switch Buttons de "Notificaciones de trabajos".  
+**Precondiciones:** Usuario autenticado como trabajador y en la pantalla de configuración.  
+**Pasos de Prueba:**  
+1. Navegar a la configuración de notificaciones.  
+2. Activar/desactivar el Switch Button de "Notificaciones de trabajos".  
+3. Observar si hay cambios en las notificaciones recibidas.  
+**Resultado Esperado:** El Switch Button debe permitir activar o desactivar las notificaciones de trabajos.  
+**Resultado Observado:** El Switch Button no realiza ninguna acción observable.  
+**Conclusión:** Prueba fallida. El Switch Button no tiene funcionalidad.  
+**Solución:** Eliminar el Switch Button o implementar la funcionalidad para activar/desactivar las notificaciones de trabajos.  
+
+---
+
+## Prueba 4: Botón para agregar archivos en postulaciones
+**Objetivo:** Verificar que exista un botón para adjuntar archivos (currículum) al realizar una postulación.  
+**Precondiciones:** Usuario autenticado como trabajador y en la pantalla de postulación.  
+**Pasos de Prueba:**  
+1. Navegar a la pantalla de postulación.  
+2. Intentar adjuntar un archivo desde la interfaz.  
+3. Observar si existe un botón para adjuntar el archivo y si este se carga correctamente.  
+**Resultado Esperado:** Debe haber un botón para adjuntar un archivo, y este debe permitir cargar el archivo correctamente.  
+**Resultado Observado:** No existe un botón para adjuntar archivos en la pantalla de postulación.  
+**Conclusión:** Prueba fallida. Falta la funcionalidad para adjuntar archivos en las postulaciones.  
+**Solución:** Agregar un botón que permita adjuntar archivos como currículums en el formulario de postulación.  
+
+---
+
+## Prueba 5: Buscador con filtros para trabajos
+**Objetivo:** Verificar que los trabajadores puedan buscar trabajos con filtros específicos.  
+**Precondiciones:** Usuario autenticado como trabajador y con ofertas de trabajo disponibles.  
+**Pasos de Prueba:**  
+1. Navegar a la pantalla de trabajos.  
+2. Intentar buscar trabajos mediante un buscador o filtros (por ejemplo, ubicación, tipo de trabajo).  
+3. Observar si se muestran resultados filtrados.  
+**Resultado Esperado:** La pantalla de trabajos debe incluir un buscador con filtros para facilitar la búsqueda de trabajos específicos.  
+**Resultado Observado:** No existe un buscador ni filtros en la pantalla de trabajos.  
+**Conclusión:** Prueba fallida. Falta la funcionalidad de buscador y filtros.  
+**Solución:** Implementar un buscador con filtros para buscar trabajos en la interfaz de trabajador.  
+
+
