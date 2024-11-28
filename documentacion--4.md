@@ -222,4 +222,49 @@ Las mejoras en el registro han reducido los errores de ingreso de datos y mejora
 
 ![image](https://github.com/user-attachments/assets/fb14125d-1674-4b25-b1d2-0a80ae3500ae)
 
+---
+
+### Avance n°7: Mejoras en Registro, Postulaciones y Gestión de Cuentas
+
+#### Registro con Confirmación de Contraseña y Actualización de Imagen
+- Se ha añadido un campo de **confirmación de contraseña** en el formulario de registro para reforzar la seguridad y evitar errores tipográficos.  
+- Además, los usuarios ahora tienen la opción de **subir o actualizar su imagen de perfil** directamente desde el formulario de registro.
+
+![9240f483-5a8e-4898-bb63-d3dcfa3fec01](https://github.com/user-attachments/assets/1ba8f014-9480-4126-80ac-db6cf8daaa24)
+
+
+---
+
+#### Datos Previos a la Postulación
+- Antes de enviar una postulación, los trabajadores ahora deben **llenar información adicional** que incluye:
+  - Motivación.
+  - Experiencia previa.
+  - Disponibilidad horaria.
+  - Ubicación.
+
+Este paso garantiza que las empresas reciban postulaciones completas y útiles.  
+
+![390648975-e4e23922-0623-4161-bd17-9d7e60300b52](https://github.com/user-attachments/assets/f6f0402e-b770-4db1-84c0-333a6cfe7f33)
+
+---
+
+#### Eliminación de Cuenta con Contraseña
+- Para reforzar la seguridad, se requiere que los usuarios ingresen su contraseña antes de proceder a eliminar su cuenta. Esto asegura que solo el propietario legítimo de la cuenta pueda realizar esta acción.
+
+---
+
+#### Gestión de Postulaciones para Empresas
+- Antes de aceptar o rechazar una postulación, las empresas ahora pueden visualizar **información detallada del postulante**, que incluye:
+  - Nombre, correo y teléfono.
+  - Motivación.
+  - Experiencia previa.
+  - Disponibilidad.
+  - Ubicación.
+- Después de revisar la información, las empresas pueden **aceptar o rechazar** la postulación desde la misma interfaz.
+
+
+
+
+![390649863-186f135b-ae52-4286-8683-198ca4b0bdae](https://github.com/user-attachments/assets/84cf3600-8c7c-47ac-944c-fa2e887d92ef)
+
 
