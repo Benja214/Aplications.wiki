@@ -1,15 +1,17 @@
 # Informe de Pruebas QA para la Aplicación de VÁNER
 ## Índice
 1. [Pruebas Semanales](#pruebas-semanales)
-   - [Semana 13](#Informe-de-Pruebas-QA semana-13)
+   - [Semana 13](#Informe-de-Pruebas-qa-semana-13)
    - [Semana 14](#informe-de-pruebas-qa-semana-14)
 2. [Resumen de Mejoras Solicitadas](#resumen-de-mejoras-solicitadas)
 
 ---
 
-# Informe de Pruebas QA semana 13
+# Pruebas Semanales
 
-## Prueba 1
+## Informe de Pruebas QA semana 13
+
+### Prueba 1
 **Objetivo**: Verificar que se muestre un mensaje de bienvenida al iniciar sesión como empresa.  
 **Precondiciones**: Usuario autenticado como empresa y en la pantalla de inicio.  
 **Pasos de Prueba**:
