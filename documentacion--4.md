@@ -25,58 +25,25 @@ El propósito de esta aplicación es ofrecer una plataforma que funcione como bu
 
 ## 2. Documentación del Frontend
 
-### Inicio de Sesión y Registro
-- Estado visual: **Completado**.  
-- Validaciones: **Finalizadas y funcionando correctamente**.  
-- Observaciones: Aunque el registro y el inicio de sesión están operativos, se han identificado algunos puntos de mejora que serán implementados en futuras actualizaciones.
+### Registro Mejorado
+- Se implementó la confirmación de contraseña en el registro y la opción de subir una imagen de perfil.  
+- Este cambio mejora la seguridad y personalización del registro.
 
-### Mejoras Implementadas:
-- **Login y Registro Sólido**: Sistema robusto con validaciones avanzadas y diseño mejorado.
-- **Cierre de sesión con confirmación y mensaje de éxito**: Implementado un diálogo de confirmación al cerrar sesión.
-- **Visualización de Ofertas de Empleo y creación de empleo**: Se añadió una sección que muestra las ofertas disponibles según el rol del usuario, con opciones específicas para el admin y empresas.
-
-![image](https://github.com/user-attachments/assets/4601aa7f-cbb3-4c22-8e56-aea64694a395)
-
-- **Visualización de Ofertas de Empleo y creación de empleo**: Se añadió una sección que muestra las ofertas disponibles según el rol del usuario y para el admin la opción de creación de algún empleo .
-
-![image](https://github.com/user-attachments/assets/23770663-ed8c-43fe-b35b-3a89561c9eb3)
-![image](https://github.com/user-attachments/assets/6bacbe62-7266-498a-b042-61fe6be4ae8a)
-
-- **Aceptar o rechazar las postulaciones de trabajadores: se añadio una seccion que permite al usuario aceptar o rechazar las postulaciones del trabajador 
-
-![aceptar o rechazar](https://github.com/user-attachments/assets/0df472f0-5204-4691-b55d-f3c7db4c4fc7)
-![postulado](https://github.com/user-attachments/assets/3be99057-d261-4d4f-a852-61590b40b70f)
+![image](https://github.com/user-attachments/assets/91313621-f29b-47d7-b25b-080977784ac5)
 
 ---
 
-### Registro de Usuario
+### Postulación con Información Adicional
+- Ahora, antes de enviar una postulación, los trabajadores deben completar un formulario adicional con información clave para las empresas.
 
-#### Descripción del Registro
-El módulo de registro en la aplicación permite a los usuarios crear una cuenta proporcionando información personal clave y credenciales de acceso. Este proceso es fundamental para garantizar que cada usuario cuente con un perfil único y seguro.
+![390648975-e4e23922-0623-4161-bd17-9d7e60300b52](https://github.com/user-attachments/assets/9fb268cd-2e78-4cf7-aa23-78e4c8f843c6)
 
-El formulario de registro incluye los siguientes campos requeridos:
-- **Nombre y Apellido**: Identificación del usuario.
-- **Número de Teléfono**: Contacto principal, recomendado para fines laborales.
-- **Correo Electrónico**: Punto de acceso al sistema y comunicación, con validación del formato.
-- **Contraseña**: Credenciales de acceso, con requisitos de seguridad avanzados (longitud mínima, uso de caracteres especiales, etc.).
+---
 
-Además, el sistema requiere la aceptación de los términos y condiciones para proceder con la creación de la cuenta. Este mecanismo asegura el cumplimiento normativo y protege tanto al usuario como a los desarrolladores frente a posibles malentendidos.
+### Gestión de Postulaciones para Empresas
+- Se añadió una sección que permite a las empresas visualizar la información del postulante antes de aceptar o rechazar su solicitud.
 
-#### Interfaz del Formulario
-- **diseño del formulario**:  fue concebido para ofrecer una experiencia de usuario fluida e intuitiva. Cada campo incluye una etiqueta clara y mensajes de error descriptivos en caso de validaciones fallidas.
-
-
-##### Ejemplo del Formulario:
-
-![WhatsApp Image 2024-11-22 at 2 37 04 PM](https://github.com/user-attachments/assets/808a7e2c-3d33-47e7-a209-d1107e0a9547)
-
-
-
-### Estructura del Frontend:
-- **Componentes**:
-  - `LoginComponent`: Maneja la lógica de autenticación.
-  - `ProfileComponent`: Permite la visualización y edición del perfil.
-  - `JobListComponent`: Muestra las ofertas de trabajo disponibles.
+![390649863-186f135b-ae52-4286-8683-198ca4b0bdae](https://github.com/user-attachments/assets/a18b09a9-59dc-4cae-87a5-7f4e1e6a2afa)
 
 ---
 
@@ -91,8 +58,6 @@ Además, el sistema requiere la aceptación de los términos y condiciones para 
 
 ### Arquitectura y Lógica del Backend:
 La aplicación sigue una arquitectura **MVC** (Modelo-Vista-Controlador) que permite separar las responsabilidades de la lógica de negocio, la visualización y la gestión de datos.
-
-
  
 ![diagrama UML](https://github.com/user-attachments/assets/27d41046-a1e8-42e1-9011-7f898109ac86)
 
