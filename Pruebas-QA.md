@@ -28,7 +28,7 @@
 
 ---
 
-## Prueba 2
+### Prueba 2
 **Objetivo**: Verificar el funcionamiento de las funciones en 'fragment_settings', especialmente el toggle switch de modo oscuro.  
 **Precondiciones**: Usuario autenticado y en la pantalla de configuración.  
 **Pasos de Prueba**:
@@ -49,7 +49,7 @@
 
 ---
 
-## Prueba 3
+### Prueba 3
 **Objetivo**: Verificar que el campo de fecha de vencimiento en 'create_job' esté configurado como tipo Date.  
 **Precondiciones**: Usuario autenticado como empresa y en la pantalla de creación de empleo.  
 **Pasos de Prueba**:
@@ -67,7 +67,7 @@
 
 ---
 
-## Prueba 4
+### Prueba 4
 **Objetivo**: Verificar la confirmación al cerrar sesión y mostrar un mensaje de cierre exitoso.  
 **Precondiciones**: Usuario autenticado.  
 **Pasos de Prueba**:
@@ -82,7 +82,7 @@
 
 ---
 
-## Prueba 5
+### Prueba 5
 **Objetivo**: Verificar la validación de modificación de correo y el uso de un token de confirmación.  
 **Precondiciones**: Usuario autenticado como empresa y en la pantalla de perfil.  
 **Pasos de Prueba**:
@@ -97,7 +97,7 @@
 
 ---
 
-## Prueba 6
+### Prueba 6
 **Objetivo**: Verificar que se pida confirmación al eliminar un usuario.  
 **Precondiciones**: Usuario autenticado y en la pantalla de perfil.  
 **Pasos de Prueba**:
@@ -111,7 +111,7 @@
 
 ---
 
-## Prueba 7
+### Prueba 7
 **Objetivo**: Verificar la validación de correos y contraseñas durante el registro.  
 **Precondiciones**: Pantalla de registro accesible.  
 **Pasos de Prueba**:
@@ -129,7 +129,7 @@
 
 ---
 
-## Prueba 8
+### Prueba 8
 **Objetivo**: Verificar que el 'nav_header_main' indique el tipo de cuenta.  
 **Precondiciones**: Usuario autenticado y en el menú principal.  
 **Pasos de Prueba**:
@@ -149,7 +149,7 @@
 
 ---
 
-## Prueba 9
+### Prueba 9
 **Objetivo**: Verificar la carga de datos del perfil al iniciar sesión.  
 **Precondiciones**: Usuario autenticado.  
 **Pasos de Prueba**:
@@ -164,7 +164,7 @@
 
 ---
 
-## Prueba 10
+### Prueba 10
 **Objetivo**: Verificar que los roles tengan acceso solo a sus funciones específicas.  
 **Precondiciones**: Usuario autenticado como Admin, Trabajador o Empresa.  
 **Pasos de Prueba**:
@@ -179,9 +179,9 @@
 
 -----
 
-# Informe de Pruebas QA Actualizado semana 14.
+## Informe de Pruebas QA semana 14.
 
-## Prueba 1: Confirmación de eliminación de cuenta
+### Prueba 1: Confirmación de eliminación de cuenta
 **Objetivo:** Verificar que se utilice BiometricPrompt o KeyguardManager para confirmar la eliminación de cuentas.  
 **Precondiciones:** Usuario autenticado y en la pantalla de perfil.  
 **Pasos de Prueba:**  
@@ -194,7 +194,7 @@
 
 ---
 
-## Prueba 2: Confirmación de correo al registrar cuenta nueva
+### Prueba 2: Confirmación de correo al registrar cuenta nueva
 **Objetivo:** Confirmar el correo electrónico al registrar una nueva cuenta.  
 **Precondiciones:** Pantalla de registro accesible.  
 **Pasos de Prueba:**  
@@ -207,7 +207,7 @@
 
 ---
 
-## Prueba 3: Mostrar contraseña en registro e inicio de sesión
+### Prueba 3: Mostrar contraseña en registro e inicio de sesión
 **Objetivo:** Verificar que el ojo para mostrar la contraseña funcione en los campos de registro e inicio de sesión.  
 **Precondiciones:** Pantalla de registro y login accesibles.  
 **Pasos de Prueba:**  
@@ -224,7 +224,7 @@
 
 ---
 
-## Prueba 4: Confirmación de clave en el registro
+### Prueba 4: Confirmación de clave en el registro
 **Objetivo:** Verificar que exista un campo para confirmar la contraseña al registrarse.  
 **Precondiciones:** Pantalla de registro accesible.  
 **Pasos de Prueba:**  
@@ -237,7 +237,7 @@
 
 ---
 
-## Prueba 5: Confirmación para eliminar trabajos como empleador
+### Prueba 5: Confirmación para eliminar trabajos como empleador
 **Objetivo:** Verificar que se solicite confirmación al eliminar trabajos creados como empleador.  
 **Precondiciones:** Usuario autenticado como empleador y con trabajos creados.  
 **Pasos de Prueba:**  
@@ -250,7 +250,7 @@
 
 ---
 
-## Prueba 6: Modificación de correo electrónico
+### Prueba 6: Modificación de correo electrónico
 **Objetivo:** Verificar que se envíe un mensaje de confirmación al correo nuevo antes de actualizarlo.  
 **Precondiciones:** Usuario autenticado y en la pantalla de perfil.  
 **Pasos de Prueba:**  
@@ -263,7 +263,7 @@
 
 ---
 
-## Prueba 7: Cambiar imagen de perfil
+### Prueba 7: Cambiar imagen de perfil
 **Objetivo:** Verificar que los usuarios puedan cambiar su imagen de perfil.  
 **Precondiciones:** Usuario autenticado y en la pantalla de perfil.  
 **Pasos de Prueba:**  
@@ -276,7 +276,7 @@
 
 ---
 
-## Prueba 8: Logo en modo oscuro
+### Prueba 8: Logo en modo oscuro
 **Objetivo:** Verificar que el logo cambie de color en modo oscuro.  
 **Precondiciones:** Modo oscuro activado en el dispositivo.  
 **Pasos de Prueba:**  
@@ -293,7 +293,7 @@
 
 ---
 
-## Prueba 9: Confirmaciones para eliminar usuarios y trabajos como administrador
+### Prueba 9: Confirmaciones para eliminar usuarios y trabajos como administrador
 **Objetivo:** Confirmar eliminación de usuarios y trabajos como administrador.  
 **Precondiciones:** Usuario autenticado como administrador.  
 **Pasos de Prueba:**  
@@ -306,7 +306,7 @@
 
 ---
 
-## Prueba 10: Error al postularse a un trabajo
+### Prueba 10: Error al postularse a un trabajo
 **Objetivo:** Solucionar el cierre inesperado al postularse a un trabajo.  
 **Precondiciones:** Usuario autenticado como trabajador y selecciona una oferta de empleo.  
 **Pasos de Prueba:**  
@@ -322,7 +322,7 @@
 
 ---
 
-## Prueba 11: Error al aceptar una postulación como empleador
+### Prueba 11: Error al aceptar una postulación como empleador
 **Objetivo:** Solucionar el cierre inesperado al aceptar una postulación.  
 **Precondiciones:** Usuario autenticado como empleador y con solicitudes de trabajo pendientes.  
 **Pasos de Prueba:**  
@@ -337,11 +337,11 @@
 
 -----
 
-# Informe de Pruebas QA Actualizado semana 15.
+## Informe de Pruebas QA Actualizado semana 15.
 
 ---
 
-## Prueba 1: Modificación de correo electrónico
+### Prueba 1: Modificación de correo electrónico
 **Objetivo:** Verificar que se pueda modificar el correo con un mensaje de confirmación enviado al nuevo correo.  
 **Precondiciones:** Usuario autenticado y en la pantalla de perfil.  
 **Pasos de Prueba:**  
@@ -355,7 +355,7 @@
 
 ---
 
-## Prueba 2: Notificación específica de aceptación de postulación
+### Prueba 2: Notificación específica de aceptación de postulación
 **Objetivo:** Verificar que las notificaciones de aceptación de postulaciones especifiquen el nombre del trabajo al cual el usuario aplicó.  
 **Precondiciones:** Usuario autenticado como trabajador y con una postulación activa.  
 **Pasos de Prueba:**  
@@ -369,7 +369,7 @@
 
 ---
 
-## Prueba 3: Switch Buttons de "Notificaciones de trabajos"
+### Prueba 3: Switch Buttons de "Notificaciones de trabajos"
 **Objetivo:** Verificar la funcionalidad de los Switch Buttons de "Notificaciones de trabajos".  
 **Precondiciones:** Usuario autenticado como trabajador y en la pantalla de configuración.  
 **Pasos de Prueba:**  
@@ -383,7 +383,7 @@
 
 ---
 
-## Prueba 4: Botón para agregar archivos en postulaciones
+### Prueba 4: Botón para agregar archivos en postulaciones
 **Objetivo:** Verificar que exista un botón para adjuntar archivos (currículum) al realizar una postulación.  
 **Precondiciones:** Usuario autenticado como trabajador y en la pantalla de postulación.  
 **Pasos de Prueba:**  
@@ -397,7 +397,7 @@
 
 ---
 
-## Prueba 5: Buscador con filtros para trabajos
+### Prueba 5: Buscador con filtros para trabajos
 **Objetivo:** Verificar que los trabajadores puedan buscar trabajos con filtros específicos.  
 **Precondiciones:** Usuario autenticado como trabajador y con ofertas de trabajo disponibles.  
 **Pasos de Prueba:**  
